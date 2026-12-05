@@ -6,6 +6,14 @@ I'm not here just to collect frameworks — I like taking open-source projects, 
 
 ---
 
+### Featured Projects
+
+- **[hermes-live-director](https://github.com/danijelzalacbgd-star/hermes-live-director)** — AI-assisted OBS Studio live production director plugin (OBS WebSocket, dry-run safety, human-confirmed go-live, secret redaction, sport/podcast/gaming profiles).
+- **[radio-ai-studio](https://github.com/danijelzalacbgd-star/radio-ai-studio)** — 100% offline SDR & Local LLM workbench for HackRF One (strictly RX-only, 20 DSP/AI tools, FM/AM/SSB/RDS/APRS/Meshtastic/SGP4, Whisper CUDA + NLLB-200 + `llama.cpp`).
+- **[CleanYourTV Contribution (#4769)](https://github.com/Gathin23/cleanyourtv/pull/4769)** — Daily-tested Telefunken Android TV (Vestel `menlo`, Android 11 → 14 OTA) debloat list & Xiaomi `MiTV-MOOQ0` Bluetooth remote scancode notes.
+
+---
+
 ### What I Work On & Explore
 
 | Area | Focus |
@@ -16,11 +24,6 @@ I'm not here just to collect frameworks — I like taking open-source projects, 
 | **Smart Home & Self-Hosted** | Home lab, local-first services, smart devices, networking & fiber optics |
 | **Android TV & Windows Optimization** | Debloating low-RAM Android TVs, custom launchers, remote remapping & clean Windows setups |
 | **SDR & Amateur Radio** | HackRF One (RX), SDR++, DSP & radio signal reception |
-
----
-
-### Open-Source Contributions
-- **[CleanYourTV](https://github.com/Gathin23/cleanyourtv)** — Contributed the tested [Telefunken Android TV (Vestel `menlo`, Android 11 → 14 OTA) debloat list & Xiaomi `MiTV-MOOQ0` remote scancode notes (#4769)](https://github.com/Gathin23/cleanyourtv/pull/4769).
 
 ---
 
