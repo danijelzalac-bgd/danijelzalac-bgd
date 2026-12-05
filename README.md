@@ -8,6 +8,7 @@ I'm not here just to collect frameworks — I like taking open-source projects, 
 
 ### Featured Projects
 
+- **[pukilix-pdf-reader](https://github.com/danijelzalacbgd-star/pukilix-pdf-reader)** — Zero-permission, ad-free, tracker-free, 100% offline Android PDF Reader (~775 KB APK, two-finger pinch-to-zoom, night mode, English & Serbian UI).
 - **[hermes-live-director](https://github.com/danijelzalacbgd-star/hermes-live-director)** — AI-assisted OBS Studio live production director plugin (OBS WebSocket, dry-run safety, human-confirmed go-live, secret redaction, sport/podcast/gaming profiles).
 - **[radio-ai-studio](https://github.com/danijelzalacbgd-star/radio-ai-studio)** — 100% offline SDR & Local LLM workbench for HackRF One (strictly RX-only, 20 DSP/AI tools, FM/AM/SSB/RDS/APRS/Meshtastic/SGP4, Whisper CUDA + NLLB-200 + `llama.cpp`).
 - **[CleanYourTV Contribution (#4769)](https://github.com/Gathin23/cleanyourtv/pull/4769)** — Daily-tested Telefunken Android TV (Vestel `menlo`, Android 11 → 14 OTA) debloat list & Xiaomi `MiTV-MOOQ0` Bluetooth remote scancode notes.
